@@ -1,0 +1,20 @@
+###Consultar todos los corredores
+GET http://localhost:2000/eventosDeportivos
+Accept: application/json
+
+
+###Consultar un corredor por id
+GET http://localhost:2000/eventosDeportivos/2
+Accept: application/json
+
+###Registrar un nuevo corredor
+POST http://localhost:2000/eventosDeportivos
+Content-Type: application/json
+
+{
+    "id": "1234",
+    "nombre": "Juan Pérez",
+    "edad": 25,
+    "categoria": "veterano",
+    "tiempoObjetivoMinutos": 120
+}

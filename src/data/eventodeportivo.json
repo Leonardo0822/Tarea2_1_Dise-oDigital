@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Leonardo Amaya",
+    "edad": 25,
+    "categoria": "Libre",
+    "tiempoObjetivoMinutos": 30
+  },
+  {
+    "id": 2,
+    "nombre": "Maria Lopez",
+    "edad": 35,
+    "categoria": "Master",
+    "tiempoObjetivoMinutos": 45
+  },
+  {
+    "id": 3,
+    "nombre": "Carlos Perez",
+    "edad": 45,
+    "categoria": "Veterano",
+    "tiempoObjetivoMinutos": 60
+  }
+]
